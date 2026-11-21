@@ -42,14 +42,6 @@ flowchart LR
 
 ##  Featured Work
 
-###  SelfBodyGS — Egocentric 3D Vision for Humanoid Manipulation
-*VinDynamics · 2026*
-- Designed a **feed-forward 3D Gaussian Splatting** framework that resolves dynamic **egocentric self-occlusion** in humanoid manipulation via real-time **proprioceptive conditioning**.
-- Built a sub-millisecond **Pinocchio-based GPU rasterization** pipeline that produces kinematic visibility fields aligned with head stereo vision, reaching **IoU ≥ 0.98** against simulator ground truth.
-- Created the **HEO (Humanoid Egocentric Occlusion) benchmark** with multi-trajectory manipulation sequences in **Genesis Sim**, plus a **temporal Gaussian memory** to reconstruct occluded workspaces.
-- Trained custom detection models on an RTX 6000 Ada (AMP/FP16) and exported through **ONNX / ONNX-Slim** for edge deployment.
-
-`PyTorch` `gsplat` `Pinocchio` `Genesis` `OpenCV` `ONNX`
 
 ###  Real-Time Voice Infrastructure
 *Taureau AI · Apr–Jun 2026*
