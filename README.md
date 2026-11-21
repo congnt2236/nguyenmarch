@@ -28,16 +28,6 @@
 |  **VLA & Multimodal** | Vision-Language-Action pipelines, multimodal retrieval (SigLIP / OpenCLIP), speech + vision + language systems |
 |  **Systems** | Real-time inference serving, streaming pipelines, distributed data infrastructure, edge deployment |
 
-```mermaid
-flowchart LR
-    A[Egocentric Vision<br/>Stereo / Proprioception] --> B[3D Representation<br/>Gaussian Splatting]
-    B --> C[World State &<br/>Temporal Memory]
-    C --> D[VLA Policy<br/>Vision-Language-Action]
-    D --> E[Humanoid Control<br/>Kinematics / Pinocchio]
-    E --> F[Sim & Real<br/>Genesis / Edge]
-    F -.data flywheel.-> A
-```
-
 ---
 
 ##  Featured Work
