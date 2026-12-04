@@ -1,6 +1,6 @@
 <!-- Replace every USERNAME with your GitHub username -->
 
-<h1 align="center">Nguyen The Cong</h1>
+<h1 align="center">The-Cong Nguyen</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=6EE7B7&center=true&vCenter=true&width=720&lines=Physical+AI+%C2%B7+Humanoid+Robotics;Vision-Language-Action+%C2%B7+Multimodal+Systems;Low-latency+AI+Infrastructure+at+Scale" alt="Typing SVG" />
